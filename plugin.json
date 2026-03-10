@@ -1,0 +1,25 @@
+{
+    "name": "SegmentBuilderAlignment",
+    "description": "Aligns segment builder dimension categories with the main navigation structure. Moves Location dimensions (country, city, region, etc.) under the Visitors category, matching the main menu hierarchy.",
+    "version": "1.0.0",
+    "theme": false,
+    "require": {
+        "matomo": ">=5.0.0-b1,<6.0.0-b1"
+    },
+    "authors": [
+        {
+            "name": "Ronan Chardonneau",
+            "email": "contact@ronan-chardonneau.fr",
+            "homepage": "https://ronan-chardonneau.fr"
+        }
+    ],
+    "homepage": "https://ronan-chardonneau.fr",
+    "license": "GPL v3+",
+    "keywords": [
+        "segment",
+        "location",
+        "category",
+        "alignment",
+        "visitors"
+    ]
+}
